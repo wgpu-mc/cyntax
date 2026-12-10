@@ -216,7 +216,7 @@ impl Punctuator {
             Punctuator::Hash => "#".to_string(),
             Punctuator::HashHash => "##".to_string(),
             Punctuator::LeftColon => "<:".to_string(),
-            Punctuator::ColonRight => "".to_string(),
+            Punctuator::ColonRight => ":>".to_string(),
             Punctuator::LessPercent => "<%".to_string(),
             Punctuator::PercentRight => "%>".to_string(),
             Punctuator::PercentColon => "%:".to_string(),

@@ -281,7 +281,7 @@ impl<'src> Iterator for Lexer<'src> {
                 self.chars.next().unwrap();
                 Some(Spanned::new(
                     range,
-                    PreprocessingToken::Punctuator(Punctuator::MinusEqual),
+                    PreprocessingToken::Punctuator(Punctuator::AsteriskEqual),
                 ))
             }
             span!(range, '%') if matches!(self.chars.peek(), Some(span!('='))) => {
